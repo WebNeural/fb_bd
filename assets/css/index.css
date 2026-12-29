@@ -46,9 +46,14 @@ body:before {
     inset: 0;
     z-index: -3;
     background:
-        radial-gradient(ellipse at 82% 5%,#2e104b 0,transparent 35%),
-        radial-gradient(ellipse at 0 70%,#1c1033 0,transparent 35%),
-        #09090b;
+        linear-gradient(rgba(9, 9, 11, .68), rgba(9, 9, 11, .78)),
+        radial-gradient(ellipse at 82% 5%, rgba(46, 16, 75, .45), transparent 35%),
+        radial-gradient(ellipse at 0 70%, rgba(28, 16, 51, .45), transparent 35%),
+        url("../photo_2026-12-29_18-25-33.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 .noise {
